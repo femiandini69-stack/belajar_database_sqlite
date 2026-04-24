@@ -142,7 +142,7 @@ class _ListUserDataPageState extends State<ListUserDataPage> {
                 child: const Icon(Icons.edit),
               ),
               TextButton(
-                onPressed: () => _delete(userList[i].id!)
+                onPressed: () => _delete(userList[i].id!),
                 child: const Icon(Icons.delete),
               ),
             ],
